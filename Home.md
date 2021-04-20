@@ -11,5 +11,6 @@ www.1lewen.com
 www.77lewen.com
 
 如以上网址无法打开，请发邮件到：haokanshuju@gmail.com 反馈。请收藏这个地址。
+本地址不定时更新！
 
 当最新网址也失效可使用免费翻墙工具访问本站。
